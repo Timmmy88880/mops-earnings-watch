@@ -2,16 +2,16 @@
   "meta": {
     "year": 2026,
     "quarter": 3,
-    "checked_at": "2026-12-07T04:13:31Z",
+    "checked_at": "2026-12-14T10:41:17Z",
     "updated_at": "2026-12-07T04:13:31Z",
     "latest_announcement_at": "2026-12-04T17:14:46+08:00",
     "schedule": "每週一 07:15（台灣時間）",
     "repository": "Timmmy88880/mops-earnings-watch",
     "source": "公開資訊觀測站",
     "source_url": "https://mopsov.twse.com.tw/mops/web/ajax_t05st01",
-    "query_from": "2026-11-09",
-    "query_through": "2026-12-07",
-    "last_query_announcements": 6679
+    "query_from": "2026-11-23",
+    "query_through": "2026-12-14",
+    "last_query_announcements": 3152
   },
   "records": [
     {
